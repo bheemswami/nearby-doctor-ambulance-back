@@ -1,0 +1,434 @@
+[
+  {
+    "name": "Dr. Amit Sharma",
+    "description": "Senior Cardiologist",
+    "image": null,
+    "location": "Jaipur, Rajasthan",
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "specialization": "Cardiology",
+    "experience": 12
+  },
+  {
+    "name": "Dr. Neha Verma",
+    "description": "Dermatologist",
+    "image": null,
+    "location": "Udaipur, Rajasthan",
+    "latitude": 24.5854,
+    "longitude": 73.7125,
+    "specialization": "Dermatology",
+    "experience": 7
+  },
+
+  {
+    "name": "Dr. Rahul Singh",
+    "description": "Orthopedic Surgeon with trauma expertise",
+    "image": null,
+    "location": "Delhi",
+    "latitude": 28.7041,
+    "longitude": 77.1025,
+    "specialization": "Orthopedics",
+    "experience": 10
+  },
+  {
+    "name": "Dr. Priya Kapoor",
+    "description": "Experienced Pediatrician",
+    "image": null,
+    "location": "Mumbai, Maharashtra",
+    "latitude": 19.076,
+    "longitude": 72.8777,
+    "specialization": "Pediatrics",
+    "experience": 8
+  },
+  {
+    "name": "Dr. Karan Mehta",
+    "description": "Expert in diabetic care & internal medicine",
+    "image": null,
+    "location": "Ahmedabad, Gujarat",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "specialization": "General Physician",
+    "experience": 11
+  },
+  {
+    "name": "Dr. Ritu Malhotra",
+    "description": "Specialist Gynecologist and Obstetrician",
+    "image": null,
+    "location": "Chandigarh",
+    "latitude": 30.7333,
+    "longitude": 76.7794,
+    "specialization": "Gynecology",
+    "experience": 9
+  },
+  {
+    "name": "Dr. Aditya Khurana",
+    "description": "Senior Neurologist with 15+ years experience",
+    "image": null,
+    "location": "Pune, Maharashtra",
+    "latitude": 18.5204,
+    "longitude": 73.8567,
+    "specialization": "Neurology",
+    "experience": 15
+  },
+  {
+    "name": "Dr. Saloni Agrawal",
+    "description": "Skin and cosmetology specialist",
+    "image": null,
+    "location": "Indore, Madhya Pradesh",
+    "latitude": 22.7196,
+    "longitude": 75.8577,
+    "specialization": "Dermatology",
+    "experience": 6
+  },
+  {
+    "name": "Dr. Manish Rao",
+    "description": "Leading Gastroenterologist",
+    "image": null,
+    "location": "Hyderabad, Telangana",
+    "latitude": 17.385,
+    "longitude": 78.4867,
+    "specialization": "Gastroenterology",
+    "experience": 13
+  },
+  {
+    "name": "Dr. Seema Bhatia",
+    "description": "Senior Radiologist",
+    "image": null,
+    "location": "Lucknow, Uttar Pradesh",
+    "latitude": 26.8467,
+    "longitude": 80.9462,
+    "specialization": "Radiology",
+    "experience": 12
+  },
+  {
+    "name": "Dr. Ashutosh Srivastava",
+    "description": "Consultant Cardiologist",
+    "image": null,
+    "location": "Kanpur, Uttar Pradesh",
+    "latitude": 26.4499,
+    "longitude": 80.3319,
+    "specialization": "Cardiology",
+    "experience": 14
+  },
+  {
+    "name": "Dr. Riya Jain",
+    "description": "Physiotherapy and sports injury specialist",
+    "image": null,
+    "location": "Bengaluru, Karnataka",
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "specialization": "Physiotherapy",
+    "experience": 5
+  },
+  {
+    "name": "Dr. Harshad Kulkarni",
+    "description": "Highly skilled ENT surgeon",
+    "image": null,
+    "location": "Nashik, Maharashtra",
+    "latitude": 19.9975,
+    "longitude": 73.7898,
+    "specialization": "ENT",
+    "experience": 9
+  },
+  {
+    "name": "Dr. Sunita Iyer",
+    "description": "Senior psychiatrist with clinical expertise",
+    "image": null,
+    "location": "Mangalore, Karnataka",
+    "latitude": 12.9141,
+    "longitude": 74.856,
+    "specialization": "Psychiatry",
+    "experience": 16
+  },
+  {
+    "name": "Dr. Nikhil Sahu",
+    "description": "Leading ophthalmologist specializing in cataract",
+    "image": null,
+    "location": "Raipur, Chhattisgarh",
+    "latitude": 21.2514,
+    "longitude": 81.6296,
+    "specialization": "Ophthalmology",
+    "experience": 7
+  },
+  {
+    "name": "Dr. Anjali Rajput",
+    "description": "Senior dental surgeon",
+    "image": null,
+    "location": "Bhopal, Madhya Pradesh",
+    "latitude": 23.2599,
+    "longitude": 77.4126,
+    "specialization": "Dentistry",
+    "experience": 10
+  },
+  {
+    "name": "Dr. Yashwant Chauhan",
+    "description": "Expert nephrologist",
+    "image": null,
+    "location": "Kota, Rajasthan",
+    "latitude": 25.2138,
+    "longitude": 75.8648,
+    "specialization": "Nephrology",
+    "experience": 11
+  },
+  {
+    "name": "Dr. Kavita Ghosh",
+    "description": "Specialist in thyroid and endocrinology",
+    "image": null,
+    "location": "Kolkata, West Bengal",
+    "latitude": 22.5726,
+    "longitude": 88.3639,
+    "specialization": "Endocrinology",
+    "experience": 8
+  },
+  {
+    "name": "Dr. Viren Patel",
+    "description": "Cardiothoracic surgeon",
+    "image": null,
+    "location": "Surat, Gujarat",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "specialization": "Cardiothoracic Surgery",
+    "experience": 12
+  },
+  {
+    "name": "Dr. Meenal Sharma",
+    "description": "Leading oncologist",
+    "image": null,
+    "location": "Jodhpur, Rajasthan",
+    "latitude": 26.2389,
+    "longitude": 73.0243,
+    "specialization": "Oncology",
+    "experience": 14
+  },
+
+  {
+    "name": "Dr. Avinash Kuldeep",
+    "description": "Pulmonologist treating asthma & COPD",
+    "image": null,
+    "location": "Nagpur, Maharashtra",
+    "latitude": 21.1458,
+    "longitude": 79.0882,
+    "specialization": "Pulmonology",
+    "experience": 8
+  },
+  {
+    "name": "Dr. Shalini Tiwari",
+    "description": "Gynecologist & women's wellness expert",
+    "image": null,
+    "location": "Gwalior, MP",
+    "latitude": 26.2183,
+    "longitude": 78.1828,
+    "specialization": "Gynecology",
+    "experience": 10
+  },
+  {
+    "name": "Dr. Rohit Gulati",
+    "description": "Highly experienced urologist",
+    "image": null,
+    "location": "Varanasi, UP",
+    "latitude": 25.3176,
+    "longitude": 82.9739,
+    "specialization": "Urology",
+    "experience": 13
+  },
+  {
+    "name": "Dr. Ayesha Khan",
+    "description": "Expert psychologist & counselor",
+    "image": null,
+    "location": "Aligarh, UP",
+    "latitude": 27.8974,
+    "longitude": 78.088,
+    "specialization": "Psychology",
+    "experience": 6
+  },
+  {
+    "name": "Dr. Chirag Shah",
+    "description": "Endoscopy & digestive disease specialist",
+    "image": null,
+    "location": "Vadodara, Gujarat",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "specialization": "Gastroenterology",
+    "experience": 12
+  },
+  {
+    "name": "Dr. Mahima Gupta",
+    "description": "Child behavioral specialist",
+    "image": null,
+    "location": "Faridabad, Haryana",
+    "latitude": 28.4089,
+    "longitude": 77.3178,
+    "specialization": "Pediatrics",
+    "experience": 7
+  },
+  {
+    "name": "Dr. Sanjay Rathi",
+    "description": "Senior neurologist and stroke specialist",
+    "image": null,
+    "location": "Hisar, Haryana",
+    "latitude": 29.1492,
+    "longitude": 75.7217,
+    "specialization": "Neurology",
+    "experience": 17
+  },
+  {
+    "name": "Dr. Meera Pillai",
+    "description": "Expert gynecologist & fertility specialist",
+    "image": null,
+    "location": "Kochi, Kerala",
+    "latitude": 9.9312,
+    "longitude": 76.2673,
+    "specialization": "Gynecology",
+    "experience": 11
+  },
+  {
+    "name": "Dr. Joseph Mathew",
+    "description": "Highly skilled orthopedic surgeon",
+    "image": null,
+    "location": "Trivandrum, Kerala",
+    "latitude": 8.5241,
+    "longitude": 76.9366,
+    "specialization": "Orthopedics",
+    "experience": 15
+  },
+  {
+    "name": "Dr. Rakesh Jadhav",
+    "description": "Experienced liver & pancreas specialist",
+    "image": null,
+    "location": "Kolhapur, Maharashtra",
+    "latitude": 16.705,
+    "longitude": 74.2433,
+    "specialization": "Gastroenterology",
+    "experience": 10
+  },
+  {
+    "name": "Dr. Naina Desai",
+    "description": "Consultant dermatologist & laser expert",
+    "image": null,
+    "location": "Rajkot, Gujarat",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "specialization": "Dermatology",
+    "experience": 6
+  },
+  {
+    "name": "Dr. Siddharth Bose",
+    "description": "Expert psychiatrist & addiction specialist",
+    "image": null,
+    "location": "Guwahati, Assam",
+    "latitude": 26.1445,
+    "longitude": 91.7362,
+    "specialization": "Psychiatry",
+    "experience": 12
+  },
+  {
+    "name": "Dr. Radhika Narayan",
+    "description": "Thyroid & metabolic disorders specialist",
+    "image": null,
+    "location": "Mysuru, Karnataka",
+    "latitude": 12.2958,
+    "longitude": 76.6394,
+    "specialization": "Endocrinology",
+    "experience": 9
+  },
+  {
+    "name": "Dr. Arvind Soni",
+    "description": "Cardiac electrophysiology specialist",
+    "image": null,
+    "location": "Jaipur, Rajasthan",
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "specialization": "Cardiology",
+    "experience": 16
+  },
+  {
+    "name": "Dr. Leena Pratap",
+    "description": "Consultant eye surgeon",
+    "image": null,
+    "location": "Patna, Bihar",
+    "latitude": 25.5941,
+    "longitude": 85.1376,
+    "specialization": "Ophthalmology",
+    "experience": 8
+  },
+  {
+    "name": "Dr. Rajashree Kulkarni",
+    "description": "Renowned oncologist with 18 years experience",
+    "image": null,
+    "location": "Nagpur, Maharashtra",
+    "latitude": 21.1458,
+    "longitude": 79.0882,
+    "specialization": "Oncology",
+    "experience": 18
+  },
+  {
+    "name": "Dr. Bharat Patel",
+    "description": "General surgeon specializing in laparoscopy",
+    "image": null,
+    "location": "Surat, Gujarat",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "specialization": "General Surgery",
+    "experience": 14
+  },
+  {
+    "name": "Dr. Anusha Reddy",
+    "description": "Experienced ENT and sinus specialist",
+    "image": null,
+    "location": "Hyderabad, Telangana",
+    "latitude": 17.385,
+    "longitude": 78.4867,
+    "specialization": "ENT",
+    "experience": 7
+  },
+  {
+    "name": "Dr. Arnav Saxena",
+    "description": "Expert kidney specialist",
+    "image": null,
+    "location": "Agra, UP",
+    "latitude": 27.1767,
+    "longitude": 78.0081,
+    "specialization": "Nephrology",
+    "experience": 9
+  },
+  {
+    "name": "Dr. Gitanjali Sethi",
+    "description": "Senior cardiologist at multispecialty hospital",
+    "image": null,
+    "location": "Amritsar, Punjab",
+    "latitude": 31.634,
+    "longitude": 74.8723,
+    "specialization": "Cardiology",
+    "experience": 13
+  },
+  {
+    "name": "Dr. Aakash Purohit",
+    "description": "Expert pulmonologist",
+    "image": null,
+    "location": "Ajmer, Rajasthan",
+    "latitude": 26.4499,
+    "longitude": 74.6399,
+    "specialization": "Pulmonology",
+    "experience": 10
+  },
+  {
+    "name": "Dr. Shreya Bansal",
+    "description": "Specialist dentist & cosmetic smile expert",
+    "image": null,
+    "location": "Noida, UP",
+    "latitude": 28.5355,
+    "longitude": 77.391,
+    "specialization": "Dentistry",
+    "experience": 6
+  },
+  {
+    "name": "Dr. Varun Jindal",
+    "description": "Vascular surgeon with 10 years experience",
+    "image": null,
+    "location": "Gurugram, Haryana",
+    "latitude": 28.4595,
+    "longitude": 77.0266,
+    "specialization": "Vascular Surgery",
+    "experience": 10
+  }
+]

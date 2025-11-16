@@ -1,0 +1,202 @@
+[
+  {
+    "title": "LifeCare Ambulance",
+    "description": "24x7 Emergency Support",
+    "image": null,
+    "location": "Jaipur",
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "vehicle_number": "RJ14 XY 2345",
+    "driver_name": "Mahavir Singh"
+  },
+  {
+    "title": "City Rapid Ambulance",
+    "description": "Fully Equipped ICU Ambulance",
+    "image": null,
+    "location": "Jodhpur",
+    "latitude": 26.2389,
+    "longitude": 73.0243,
+    "vehicle_number": "RJ19 AB 9900",
+    "driver_name": "Ramesh Kumar"
+  },
+  {
+    "title": "SwiftAid Ambulance",
+    "description": "Basic Life Support Vehicle",
+    "image": null,
+    "location": "Ajmer",
+    "latitude": 26.4499,
+    "longitude": 74.6399,
+    "vehicle_number": "RJ01 CB 1123",
+    "driver_name": "Vikram Rathore"
+  },
+  {
+    "title": "MediServe Ambulance",
+    "description": "Neonatal Transport Expert",
+    "image": null,
+    "location": "Kota",
+    "latitude": 25.2138,
+    "longitude": 75.8648,
+    "vehicle_number": "RJ20 AD 4411",
+    "driver_name": "Harish Patel"
+  },
+  {
+    "title": "PulseCare Ambulance",
+    "description": "Rapid Emergency Response Unit",
+    "image": null,
+    "location": "Udaipur",
+    "latitude": 24.5854,
+    "longitude": 73.7125,
+    "vehicle_number": "RJ27 MK 8844",
+    "driver_name": "Devendra Singh"
+  },
+  {
+    "title": "Guardian Ambulance",
+    "description": "Cardiac ICU on Wheels",
+    "image": null,
+    "location": "Bikaner",
+    "latitude": 28.0229,
+    "longitude": 73.3119,
+    "vehicle_number": "RJ07 FC 5522",
+    "driver_name": "Shankar Lal"
+  },
+  {
+    "title": "RescueLine Ambulance",
+    "description": "Emergency Trauma Care",
+    "image": null,
+    "location": "Delhi",
+    "latitude": 28.7041,
+    "longitude": 77.1025,
+    "vehicle_number": "DL01 AB 9090",
+    "driver_name": "Aman Kumar"
+  },
+  {
+    "title": "MetroAid Ambulance",
+    "description": "Advanced Support Ambulance",
+    "image": null,
+    "location": "Mumbai",
+    "latitude": 19.076,
+    "longitude": 72.8777,
+    "vehicle_number": "MH01 FG 7722",
+    "driver_name": "Suresh Pawar"
+  },
+  {
+    "title": "HealFast Ambulance",
+    "description": "Basic Transport Ambulance",
+    "image": null,
+    "location": "Pune",
+    "latitude": 18.5204,
+    "longitude": 73.8567,
+    "vehicle_number": "MH12 JB 3001",
+    "driver_name": "Rajendra Jagtap"
+  },
+  {
+    "title": "SafeMove Ambulance",
+    "description": "Mountain Rescue Vehicle",
+    "image": null,
+    "location": "Shimla",
+    "latitude": 31.1048,
+    "longitude": 77.1734,
+    "vehicle_number": "HP03 KT 6655",
+    "driver_name": "Pratap Negi"
+  },
+  {
+    "title": "QuickReach Ambulance",
+    "description": "General Medical Transport",
+    "image": null,
+    "location": "Chandigarh",
+    "latitude": 30.7333,
+    "longitude": 76.7794,
+    "vehicle_number": "CH01 LS 4488",
+    "driver_name": "Rohit Kumar"
+  },
+  {
+    "title": "AlphaCare Ambulance",
+    "description": "Modern ICU Support",
+    "image": null,
+    "location": "Ahmedabad",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "vehicle_number": "GJ01 ML 9211",
+    "driver_name": "Jayesh Patel"
+  },
+  {
+    "title": "LifeBridge Ambulance",
+    "description": "Critical Patient Transfer",
+    "image": null,
+    "location": "Surat",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "vehicle_number": "GJ05 AE 1212",
+    "driver_name": "Vimal Chauhan"
+  },
+  {
+    "title": "PrimeRescue Ambulance",
+    "description": "High-Tech Advanced Life Support",
+    "image": null,
+    "location": "Bhopal",
+    "latitude": 23.2599,
+    "longitude": 77.4126,
+    "vehicle_number": "MP04 HG 3355",
+    "driver_name": "Anil Tiwari"
+  },
+  {
+    "title": "CareFleet Ambulance",
+    "description": "Routine Patient Transfer",
+    "image": null,
+    "location": "Indore",
+    "latitude": 22.7196,
+    "longitude": 75.8577,
+    "vehicle_number": "MP09 DR 5577",
+    "driver_name": "Dheeraj Soni"
+  },
+  {
+    "title": "UltraMedic Ambulance",
+    "description": "Ventilator Enabled Vehicle",
+    "image": null,
+    "location": "Nagpur",
+    "latitude": 21.1458,
+    "longitude": 79.0882,
+    "vehicle_number": "MH31 TS 8811",
+    "driver_name": "Nitin Deshmukh"
+  },
+  {
+    "title": "RapidAid Ambulance",
+    "description": "Stroke & Cardiac Emergency Unit",
+    "image": null,
+    "location": "Hyderabad",
+    "latitude": 17.385,
+    "longitude": 78.4867,
+    "vehicle_number": "TS09 KP 1100",
+    "driver_name": "Syed Imran"
+  },
+  {
+    "title": "SwiftRescue Ambulance",
+    "description": "Trauma & Accident Response",
+    "image": null,
+    "location": "Bengaluru",
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "vehicle_number": "KA02 NJ 7711",
+    "driver_name": "Mohammed Arif"
+  },
+  {
+    "title": "CityCare Ambulance",
+    "description": "Specialized Neonatal Transport",
+    "image": null,
+    "location": "Chennai",
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "vehicle_number": "TN01 BB 4566",
+    "driver_name": "S. Raghavan"
+  },
+  {
+    "title": "StarMedic Ambulance",
+    "description": "High Priority Emergency Transfer",
+    "image": null,
+    "location": "Kolkata",
+    "latitude": 22.5726,
+    "longitude": 88.3639,
+    "vehicle_number": "WB04 PL 9088",
+    "driver_name": "Arindam Ghosh"
+  }
+]
